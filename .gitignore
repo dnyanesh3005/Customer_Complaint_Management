@@ -1,0 +1,31 @@
+# Environments & Virtual Environments
+.venv/
+venv/
+env/
+ENV/
+*.env
+backend/.env
+frontend/.env
+
+# Python Bytecode & Cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+
+# Node.js
+node_modules/
+dist/
+build/
+
+# Scratch & temporary logs/tests
+backend/scratch/
+backend/test_llm.py
+*.log
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

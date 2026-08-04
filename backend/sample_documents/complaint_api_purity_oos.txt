@@ -1,0 +1,76 @@
+CUSTOMER COMPLAINT REPORT
+API QUALITY DEVIATION - PURITY OUT OF SPECIFICATION
+
+Reference No.: BPC-QC-2024-0178
+Date of Complaint: February 08, 2024
+Complaint Received Via: Customer Portal / Courier (Physical Samples)
+
+─────────────────────────────────────────────
+CUSTOMER INFORMATION
+─────────────────────────────────────────────
+Company: BioPharm Synthesis GmbH
+Contact Person: Dr. Klaus Werner
+Designation: Head of Quality Assurance
+Email: k.werner@biopharm-synthesis.de
+Phone: +49-89-4523-7890
+Address: Industriestrasse 47, 80939 Munich, Germany
+
+─────────────────────────────────────────────
+PRODUCT & BATCH INFORMATION
+─────────────────────────────────────────────
+API Name: Losartan Potassium (USP Grade)
+Product Code: LPK-USP-101
+Batch/Lot Number: API-LPK-2023-1147
+Manufacturing Date: September 05, 2023
+Expiry Date: September 2025
+Certificate of Analysis Reference: COA-LPK-2023-1147-Rev0
+Quantity Purchased: 50 kg
+Quantity Affected: 50 kg (entire batch)
+
+─────────────────────────────────────────────
+COMPLAINT DETAILS
+─────────────────────────────────────────────
+Complaint Type: Product Quality - Out of Specification (OOS) Result
+
+DETAILED DESCRIPTION:
+BioPharm Synthesis GmbH received the above batch of Losartan Potassium API on November 12, 2023. Upon receipt, our QC laboratory conducted full incoming quality inspection per our SOP QC-IN-007 (Incoming Raw Material Testing Protocol).
+
+Our testing revealed the following OUT OF SPECIFICATION (OOS) results:
+
+Test Parameter        | Specification (USP)      | Our Result    | COA Value
+─────────────────────────────────────────────────────────────────────────────
+Assay (HPLC)         | 98.0% - 102.0%           | 96.2%         | 99.8%
+Related Substances:   |                          |               |
+  - Losartan Acid    | NMT 0.5%                 | 1.12%         | 0.08%
+  - Unknown Imp. A   | NMT 0.10%                | 0.34%         | < 0.05%
+Water Content (KF)   | NMT 0.5%                 | 0.42%         | 0.38%
+Heavy Metals         | NMT 10 ppm               | PASS           | PASS
+
+The assay value of 96.2% is significantly below the USP specification of NLT 98.0%, and the related substance Losartan Acid at 1.12% exceeds the limit of NMT 0.5% by more than double. The presence of Unknown Impurity A at 0.34% is also a major concern and will require structural identification.
+
+IMPACT ASSESSMENT:
+- The affected batch (50 kg) has been placed on QUARANTINE HOLD.
+- No product manufactured using this API batch has been released to market.
+- The COA values provided do not match our independent test results, raising concerns about data integrity.
+
+─────────────────────────────────────────────
+SEVERITY ASSESSMENT
+─────────────────────────────────────────────
+Our assessment: CRITICAL
+Justification: OOS assay results and elevated impurities in an API destined for human use. 
+Discrepancy between supplier COA and independent test results raises data integrity concerns.
+Potential regulatory implications: EMA reporting may be required.
+
+─────────────────────────────────────────────
+REQUESTS
+─────────────────────────────────────────────
+1. Immediate confirmation of receipt of this complaint.
+2. Provision of retained batch samples and full analytical raw data (chromatograms).
+3. Root cause investigation report within 15 working days.
+4. Replacement batch of Losartan Potassium API meeting all USP specifications.
+5. Corrective actions to prevent recurrence, specifically addressing:
+   a. Manufacturing process controls for related substances
+   b. COA data accuracy and laboratory control system
+6. Regulatory impact assessment
+
+This complaint supersedes our initial verbal notification made on February 05, 2024 to your sales representative Mr. Thomas Reid.
