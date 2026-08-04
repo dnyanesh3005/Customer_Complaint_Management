@@ -467,7 +467,7 @@ export default function ComplaintForm() {
           display: 'flex', alignItems: 'center', gap: 6,
         }}>
           <Sparkles size={12} color="#7C3AED" />
-          BONUS AI FEATURES &amp; INTEL
+          AI FEATURES
         </div>
 
         <div className="bonus-features-bar">
