@@ -1,0 +1,14 @@
+[build]
+builder = "nixpacks"
+
+[[services]]
+name = "backend"
+root = "backend"
+nixpacks.buildCommand = "pip install -r requirements.txt"
+nixpacks.startCommand = "uvicorn main:app --host 0.0.0.0 --port $PORT"
+
+[[services]]
+name = "frontend"
+root = "frontend"
+nixpacks.buildCommand = "npm install && npm run build"
+nixpacks.startCommand = "npm run preview"
